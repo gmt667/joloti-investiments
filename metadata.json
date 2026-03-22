@@ -1,0 +1,9 @@
+
+{
+  "name": "Joloti Investments",
+  "description": "Premium timber products from Malawi - Specialists in Pine, Blue Gums, and Gmelina planks with full multilingual support and AI Timber Analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

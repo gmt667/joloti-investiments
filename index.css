@@ -1,0 +1,23 @@
+:root {
+  --forest-deep: #081c15;
+  --forest-mid: #1b4332;
+  --leaf-bright: #52b788;
+  --cream-white: #fdfaf6;
+  --text-primary: #1a1a1a;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cream-white);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.wood-grain {
+  position: relative;
+}
+
+.text-dark-vibrant {
+  color: #081c15;
+}
